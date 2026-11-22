@@ -98,6 +98,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Flow](https://github.com/A-EDev/Flow) — An open-source client for watching online video content. `MDY` `FOSS`
 - [Syncara](https://github.com/khaled-0/Syncara) — An open-source media streaming client. `MDY` `FOSS`
 - [Materialious](https://github.com/Materialious/Materialious) — A Material-styled frontend for Invidious. `MD` `FOSS`
+- [WizeStream](https://github.com/wizdom13/WizeStream) — An independently maintained NewPipe-based Android streaming client with Material 3 Expressive theming. `MD3E` `FOSS` `FORK`
 
 ### Music Streaming
 
@@ -199,6 +200,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) — A privacy-friendly local music player. `MDY` `FOSS`
 - [Gramophone](https://github.com/AkaneTan/Gramophone) — An open-source local music player. `MDY` `FOSS`
 - [SuvMusic](https://github.com/suvojeet-sengupta/SuvMusic) — An open-source Android music app with local and streamed playback, Material 3 UI, and Material You dynamic colors. `MDY` `FOSS`
+- [Levyra](https://github.com/LUC4N3X/Levyra-deepsound) — An open-source music player for Android, Windows, and Linux with local and streamed playback. `MD3E` `FOSS`
+- [myMusic](https://github.com/mytv-android/myMusic) — An open-source Android music client for phones, tablets, foldables, and TVs. `MD3E` `FOSS`
 
 ## Video Players
 
@@ -214,6 +217,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Saber](https://github.com/adil192/saber) — An open-source handwriting and note-taking app. `MDY` `FOSS`
 - [Moe Memos](https://github.com/mudkipme/MoeMemosAndroid) — An Android client for the Memos note-taking service. `MDY` `FOSS`
 - [jtx Board](https://github.com/TechbeeAT/jtxBoard) — A journal, task, and calendar app. `MDY` `FOSS`
+- [Jotter](https://github.com/OpenAppsLabs/Jotter) — An open-source, offline-first notes app with Material You dynamic theming. `MD3E` `FOSS`
+- [VerveDo](https://github.com/Super12138/VerveDo) — An open-source to-do app built with Jetpack Compose. `MD3E` `FOSS`
 
 ## Calendars
 
@@ -302,6 +307,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [LibChecker](https://github.com/LibChecker/LibChecker) — An open-source app for inspecting libraries used by Android apps. `MDY` `FOSS`
 - [Data Monitor](https://github.com/itsdrnoob/DataMonitor) — An open-source network usage monitor. `MDY` `FOSS`
 - [Fern](https://github.com/wized2/Fern) — An open-source offline system monitor for Android, covering CPU, memory, battery, thermals, and network activity with Material You theming. `MDY` `FOSS`
+- [RvSystem Monitor](https://github.com/Rve27/RvSystem-Monitor) — An open-source Android system monitor with a Jetpack Compose UI and Rust backend. `MD3E` `FOSS`
 
 ## Document Scanning & Reading
 
@@ -310,6 +316,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Episteme Reader](https://github.com/Aryan-Raj3112/episteme) — An open-source document reader. `MDY` `FOSS`
 
 - [PDF Toolkit](https://github.com/Karna14314/Pdf_Tools) — An open-source offline PDF toolkit for scanning, editing, annotating, and converting documents on Android. `MDY` `FOSS`
+- [Docucraft](https://github.com/BobbyESP/Docucraft) — An open-source on-device document scanner, searchable library, and PDF reader. `MD3E` `FOSS`
 
 ## Education
 
@@ -385,11 +392,13 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [LinkSheet](https://github.com/1fexd/LinkSheet) — An open-source link handling and redirect tool. `MDY` `FOSS`
 - [Tarnhelm](https://github.com/lz233/Tarnhelm) — An open-source link cleaner. `MDY` `FOSS`
 - [Untracker](https://github.com/zhanghai/Untracker) — An open-source tool for removing tracking parameters from links. `MDY` `FOSS`
+- [Securify](https://github.com/RabehX/Securify) — An open-source Android root checker and Play Integrity API utility. `MD3E` `FOSS`
 
 ## File Managers
 
 - [Material Files](https://github.com/zhanghai/MaterialFiles) — An open-source file manager with a Material You interface. `MDY` `FOSS`
 - [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) — A privacy-friendly file manager from the Fossify suite. `MDY` `FOSS`
+- [XFiles](https://github.com/Local1stDotApp/XFiles) — An offline Android file manager with dual-pane browsing, archive support, and optional root access. `MD3E` `FOSS`
 
 ## App Stores
 
@@ -448,6 +457,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Weight Tracker](https://github.com/AdityaHebballe/Weight-Tracker) — An open-source weight tracking app. `MD3E` `FOSS`
 - [Table Habit](https://github.com/FriesI23/mhabit) — An open-source habit tracker. `MDY` `FOSS`
 - [Habo](https://github.com/xpavle00/Habo) — An open-source habit tracking app. `MD` `FOSS`
+- [Damier](https://github.com/Lijucay/Damier) — An Android habit and activity tracker with NFC check-ins. `MD3E`
+- [Med](https://github.com/FeDeveloper95/Med) — An open-source Android medicine reminder and medical-history tracker. `MD3E` `FOSS`
 
 ## Counters
 
