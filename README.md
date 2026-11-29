@@ -99,6 +99,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Syncara](https://github.com/khaled-0/Syncara) — An open-source media streaming client. `MDY` `FOSS`
 - [Materialious](https://github.com/Materialious/Materialious) — A Material-styled frontend for Invidious. `MD` `FOSS`
 - [WizeStream](https://github.com/wizdom13/WizeStream) — An independently maintained NewPipe-based Android streaming client with Material 3 Expressive theming. `MD3E` `FOSS` `FORK`
+- [Skipii](https://github.com/deciocrytek/Skipii) — An open-source YouTube client with a Material 3 Expressive interface and wallpaper-based Material You colors. `MD3E` `FOSS`
+- [Koda](https://github.com/Ivorisnoob/Koda) — An open-source YouTube Music client for music and video playback, built with Material 3 Expressive and dynamic colors. `MD3E` `FOSS`
 
 ### Music Streaming
 
@@ -143,6 +145,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [MaterialGallery Android](https://github.com/NUmeroAndDev/MaterialGallery-android) — An app showcasing Material Design components and patterns. `MDY` `FOSS`
 - [Monet Color Previewer](https://github.com/Smooth-E/monet-color-previewer) — A tool for previewing Material You color palettes. `MDY` `FOSS`
 - [Adaptive Theme](https://github.com/xLexip/Adaptive-Theme) — An open-source utility that switches Android light/dark mode using ambient light and can synchronize wallpapers, with Material You theming. `MDY` `FOSS`
+- [ColorBlendr](https://github.com/Mahmud0808/ColorBlendr) — An open-source utility for customizing Android's Material You color palette, with a Material 3 Expressive interface. `MD3E` `FOSS`
 
 ## Root & System Management
 
@@ -180,6 +183,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Fossify Keyboard](https://github.com/FossifyOrg/Keyboard) — An open-source keyboard app. `MDY` `FOSS`
 - [HeliBoard](https://github.com/Helium314/HeliBoard) — A privacy-conscious, open-source keyboard. `MDY` `FOSS`
 - [FlorisBoard](https://github.com/florisboard/florisboard) — An extensible open-source keyboard. `MDY` `FOSS`
+- [Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) — An open-source Android keyboard with Material 3 Expressive components, dynamic colors, and plugin support. `MD3E` `FOSS`
 
 ## Icons & Wallpapers
 
@@ -187,6 +191,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Arcticons](https://github.com/Donnnno/Arcticons) — An open-source line icon pack. `MDY` `FOSS`
 - [Paperize](https://github.com/Anthonyy232/Paperize) — An open-source wallpaper app. `MDY` `FOSS`
 - [WallYou](https://github.com/you-apps/WallYou) — An open-source wallpaper app. `MDY` `FOSS`
+- [Peristyle](https://github.com/Hamza417/Peristyle) — An open-source Android wallpaper manager with Material 3 components and wallpaper-based dynamic colors. `MDY` `FOSS`
 
 ## Music Players
 
@@ -239,6 +244,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Thorium](https://github.com/Alex313031/Thorium-Android) — A Chromium-based browser project for Android. `MDY` `FOSS`
 - [WebLibre](https://github.com/FaFre/WebLibre) — An open-source privacy-focused browser. `MDY` `FOSS`
 - [Fulguris](https://github.com/Slion/Fulguris) — An open-source Android web browser. `MD` `FOSS`
+- [Petal Browser](https://github.com/shreyagarwal72/petal) — An open-source GeckoView-based Android browser with a Material 3 Expressive interface and wallpaper-derived dynamic colors. `MD3E` `FOSS`
+- [Candy Browser](https://github.com/sk2andy/candy-browser) — An Android browser with GeckoView and System WebView engines, Material 3 components, and an optional dynamic-color theme. `MDY`
 
 ## Developer Tools
 
@@ -277,6 +284,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Image Toolbox](https://github.com/T8RIN/ImageToolbox) — An open-source image editing and processing toolkit. `MD3E` `FOSS`
 - [Easy Watermark](https://github.com/rosuH/EasyWatermark) — An open-source image watermarking app. `MDY` `FOSS`
 - [ExifEraser](https://github.com/Tommy-Geenexus/exif-eraser) — An open-source tool for removing metadata from images. `MDY` `FOSS`
+- [Lumen](https://github.com/subhashhhhhh/Lumen) — An open-source Android photo gallery with a selectable Material 3 Expressive interface and wallpaper-derived dynamic colors. `MD3E` `FOSS`
 
 ## Camera Apps
 
@@ -404,6 +412,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 
 - [Droid-ify](https://github.com/Iamlooker/Droid-ify) — A modern client for browsing and installing apps from F-Droid repositories. `MDY` `FOSS`
 - [Neo Store](https://github.com/NeoApplications/Neo-Store) — An alternative F-Droid client with a modern Material interface. `MDY` `FOSS`
+- [Vyxel Apps](https://github.com/NikhilKain/vyxel-apps) — An open-source Android app discovery and store client with a Material 3 Expressive interface and dynamic colors. `MD3E` `FOSS`
 
 ## Readers
 
@@ -459,6 +468,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Habo](https://github.com/xpavle00/Habo) — An open-source habit tracking app. `MD` `FOSS`
 - [Damier](https://github.com/Lijucay/Damier) — An Android habit and activity tracker with NFC check-ins. `MD3E`
 - [Med](https://github.com/FeDeveloper95/Med) — An open-source Android medicine reminder and medical-history tracker. `MD3E` `FOSS`
+- [Stride](https://github.com/NikhilKain/stride) — An open-source step counter with a Material 3 Expressive interface and Material You wallpaper colors. `MD3E` `FOSS`
 
 ## Counters
 
