@@ -140,6 +140,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Klick'r](https://github.com/Nain57/Smart-AutoClicker) — An open-source smart auto-clicker. `MDY` `FOSS`
 - [Round Sync](https://github.com/newhinton/Round-Sync) — An Android client for managing file synchronization with rclone. `MDY` `FOSS`
 
+- [NexFlow](https://github.com/ADSFAaron/NexFlow) — An open-source Android automation app for building trigger-and-action workflows, with a Jetpack Compose Material 3 interface. `MD` `FOSS`
 ## Material Design Resources
 
 - [MaterialGallery Android](https://github.com/NUmeroAndDev/MaterialGallery-android) — An app showcasing Material Design components and patterns. `MDY` `FOSS`
