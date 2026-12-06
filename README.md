@@ -156,6 +156,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 
 - [MKM (Minimal Kernel Manager)](https://github.com/zenithblue-oss/mkm) — An open-source Android kernel manager and system monitor with root or Shizuku support. `MDY` `FOSS`
 
+- [RvKernel Manager](https://github.com/Rve27/RvKernel-Manager) — An open-source kernel tuning and device monitoring app with Material 3 Expressive and system-color theming. `MD3E` `FOSS`
 ## Communication Tools
 
 - [Connect You](https://github.com/you-apps/ConnectYou) — An open-source contacts and communication app. `MDY` `FOSS`
@@ -208,6 +209,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Levyra](https://github.com/LUC4N3X/Levyra-deepsound) — An open-source music player for Android, Windows, and Linux with local and streamed playback. `MD3E` `FOSS`
 - [myMusic](https://github.com/mytv-android/myMusic) — An open-source Android music client for phones, tablets, foldables, and TVs. `MD3E` `FOSS`
 
+- [PixelMusic](https://github.com/ianshulyadav/PixelMusic) — An Android music player for local files, YouTube Music, and Telegram audio, with Material 3 Expressive design. `MD3E` `FOSS`
 ## Video Players
 
 - [Next Player](https://github.com/anilbeesetti/nextplayer) — An open-source video player. `MDY` `FOSS`
@@ -225,6 +227,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Jotter](https://github.com/OpenAppsLabs/Jotter) — An open-source, offline-first notes app with Material You dynamic theming. `MD3E` `FOSS`
 - [VerveDo](https://github.com/Super12138/VerveDo) — An open-source to-do app built with Jetpack Compose. `MD3E` `FOSS`
 
+- [RyNotes](https://github.com/rynekryz/rynotes) — A private Android notes app with folders, tags, a vault, and Material 3 Expressive dynamic theming. `MD3E` `FOSS`
 ## Calendars
 
 - [Fossify Calendar](https://github.com/FossifyOrg/Calendar) — A privacy-friendly calendar app. `MDY` `FOSS`
@@ -238,6 +241,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Clock You](https://github.com/you-apps/ClockYou) — An open-source clock and alarm app. `MDY` `FOSS`
 - [Fossify Clock](https://github.com/FossifyOrg/Clock) — An open-source clock, alarm, and timer app. `MDY` `FOSS`
 
+- [Clock](https://github.com/rbouaf/material-clock) — An installable Jetpack Compose clock app recreating a Material 3 Expressive research concept, with alarms, timers, world clock, and stopwatch. `MD3E` `FOSS`
 ## Browsers
 
 - [Cromite](https://github.com/uazo/cromite) — A privacy-oriented Chromium-based browser. `MDY` `FOSS` `FORK`
@@ -259,6 +263,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 
 - [Trending AI](https://github.com/HarlonWang/TrendingAI) — An open-source app that curates GitHub Trending, Hacker News, and Product Hunt with AI summaries. `MD` `FOSS`
 
+- [SwitchAI](https://github.com/WSTxda/SwitchAI) — An Android assistant selector with widgets and Quick Settings tiles, built with Material 3 Expressive. `MD3E` `FOSS`
+- [LastChat](https://github.com/Cocolalilal/LastChat) — A privacy-focused Android AI chat client forked from RikkaHub, with a Material 3 Expressive-inspired interface. `MD3E` `FOSS` `FORK`
 ## Translators
 
 - [Translate You](https://github.com/you-apps/TranslateYou) — An open-source translation app. `MDY` `FOSS`
@@ -423,6 +429,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [ReadYou](https://github.com/Ashinch/ReadYou) — An open-source RSS reader with a Material You design. `MDY` `FOSS`
 - [Feeder](https://github.com/spacecowboy/Feeder) — An open-source RSS reader for following news feeds. `MDY` `FOSS`
 
+- [WikiReader](https://github.com/nsh07/WikiReader) — A lightweight Wikipedia reader with offline articles, Material 3 Expressive design, and Material You dynamic colors. `MD3E` `FOSS`
 ## Weather
 
 - [WeatherMaster](https://github.com/PranshulGG/WeatherMaster) — An open-source weather forecast app. `MDY` `FOSS`
@@ -470,6 +477,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Med](https://github.com/FeDeveloper95/Med) — An open-source Android medicine reminder and medical-history tracker. `MD3E` `FOSS`
 - [Stride](https://github.com/NikhilKain/stride) — An open-source step counter with a Material 3 Expressive interface and Material You wallpaper colors. `MD3E` `FOSS`
 
+- [Zenith](https://github.com/1372Slash/Zenith) — A digital wellbeing app for monitoring usage and helping reduce compulsive scrolling, built with Material 3 Expressive. `MD3E` `FOSS`
 ## Counters
 
 - [Simple Counter](https://github.com/quicksc0p3r/simplecounter) — An open-source tally counter. `MDY` `FOSS`
