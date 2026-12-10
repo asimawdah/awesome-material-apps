@@ -237,6 +237,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 
 ## Clocks & Timers
 
+- [Standby Desk](https://standbydesk.app) — Turns an idle Android device into an always-on desk clock, widget dashboard, and local PC macro deck. `MDY` `MD3E`
 - [Tomato](https://github.com/nsh07/Tomato) — A Pomodoro timer. `MD3E` `FOSS`
 - [Cofi](https://github.com/rozPierog/Cofi) — A focus timer for productivity sessions. `MD3E` `FOSS`
 - [Clock You](https://github.com/you-apps/ClockYou) — An open-source clock and alarm app. `MDY` `FOSS`
