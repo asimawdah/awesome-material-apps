@@ -210,6 +210,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Levyra](https://github.com/LUC4N3X/Levyra-deepsound) — An open-source music player for Android, Windows, and Linux with local and streamed playback. `MD3E` `FOSS`
 - [myMusic](https://github.com/mytv-android/myMusic) — An open-source Android music client for phones, tablets, foldables, and TVs. `MD3E` `FOSS`
 
+- [Shyntax Audio](https://github.com/PedjoeangSolo/shyntax-audio) — An open-source local music player with an opt-in Rust DSP engine: 31-band biquad EQ, parametric EQ, resampler and limiter. `MD` `FOSS`
 - [PixelMusic](https://github.com/ianshulyadav/PixelMusic) — An Android music player for local files, YouTube Music, and Telegram audio, with Material 3 Expressive design. `MD3E` `FOSS`
 ## Video Players
 
