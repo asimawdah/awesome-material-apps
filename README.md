@@ -186,6 +186,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [HeliBoard](https://github.com/Helium314/HeliBoard) — A privacy-conscious, open-source keyboard. `MDY` `FOSS`
 - [FlorisBoard](https://github.com/florisboard/florisboard) — An extensible open-source keyboard. `MDY` `FOSS`
 - [Expressive Keyboard](https://github.com/kotlalipopus/Expressive-Keyboard) — An open-source Android keyboard with Material 3 Expressive components, dynamic colors, and plugin support. `MD3E` `FOSS`
+- [Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard) — A free, ad-free Bengali keyboard with glide typing, GIFs, voice typing and 160 themes. `MDY` `FOSS`
 
 ## Icons & Wallpapers
 
@@ -212,6 +213,8 @@ Awesome Material Apps is an independent, community-driven directory for discover
 
 - [Shyntax Audio](https://github.com/PedjoeangSolo/shyntax-audio) — An open-source local music player with an opt-in Rust DSP engine: 31-band biquad EQ, parametric EQ, resampler and limiter. `MD` `FOSS`
 - [PixelMusic](https://github.com/ianshulyadav/PixelMusic) — An Android music player for local files, YouTube Music, and Telegram audio, with Material 3 Expressive design. `MD3E` `FOSS`
+- [VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC) — A free offline music player with playlists, an equalizer, lyrics and A-B loop. `MD` `FOSS`
+
 ## Video Players
 
 - [Next Player](https://github.com/anilbeesetti/nextplayer) — An open-source video player. `MDY` `FOSS`
@@ -371,6 +374,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [qBitController](https://github.com/Bartuzen/qBitController) — An open-source remote client for qBittorrent. `MDY` `FOSS`
 - [Tremotesf](https://github.com/equeim/tremotesf-android) — An open-source remote client for Transmission. `MDY` `FOSS`
 - [qBittorrent Manager](https://github.com/Yash-Garg/qBittorrent-Manager) — An Android remote client for qBittorrent. `MD` `FOSS`
+- [Nabbo](https://github.com/saha-likhon/Nabbo) — A free video and audio downloader for 1,000+ websites, with Material You dynamic colour. `MDY` `FOSS`
 
 ## Maps & Navigation
 
