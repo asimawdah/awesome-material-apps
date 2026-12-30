@@ -180,6 +180,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [Kvaesitso](https://github.com/MM2-0/Kvaesitso) — A customizable, search-focused Android launcher. `MDY` `FOSS`
 - [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) — A customizable launcher inspired by the Pixel Launcher. `MDY` `FOSS`
 - [Fossify Launcher](https://github.com/FossifyOrg/Launcher) — A lightweight, open-source home screen launcher. `MDY` `FOSS`
+- [DastLauncher](https://github.com/danielsebesta/DastLauncher) — A list-first Android launcher for one-handed use, with Material 3 Expressive and wallpaper-based colors. `MD3E` `FOSS`
 
 ## Keyboards
 
