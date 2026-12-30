@@ -112,6 +112,7 @@ Awesome Material Apps is an independent, community-driven directory for discover
 - [OuterTune](https://github.com/DD3Boh/OuterTune) — An open-source music streaming client. `MDY` `FOSS` `FORK`
 - [Musify](https://github.com/gokadzev/Musify) — An open-source music streaming client. `MDY` `FOSS`
 - [Youamp](https://github.com/siper/Youamp) — An open-source music streaming app. `MDY` `FOSS`
+- [BitChord +](https://github.com/d-milkm4n/BitChord-Plus) — An open-source YouTube Music client fork with real-stem karaoke on any phone. `MDY` `FOSS` `FORK`
 
 ## Media Tracking
 
